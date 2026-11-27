@@ -353,3 +353,14 @@ footer {
   .f-quick-links { display: none; }
   .f-extra { display: none; }
 }
+
+/* Tablet nav: keep 6 items on one line next to the Get Started button */
+@media (min-width: 769px) and (max-width: 1024px) {
+  nav { padding: 0 20px; }
+  .nav-left { gap: 20px; }
+  .nav-links { gap: 12px; }
+  .nav-links li { flex-shrink: 0; }
+  .nav-links a { font-size: 12px; white-space: nowrap; }
+  .nav-right, .nav-cta { flex-shrink: 0; }
+  .nav-cta { padding: 8px 14px; font-size: 13px; white-space: nowrap; }
+}
