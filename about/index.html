@@ -35,6 +35,134 @@
   .cta-btn-group { flex-direction: column; align-items: center; gap: 12px; }
   .btn-white, .btn-outline-white { width: 100%; max-width: 300px; text-align: center; }
 }
+
+/* Desktop-only side panel. Hidden at max-width 1024px so tablet/mobile stay unchanged. */
+.about-aside { display: none; }
+@media (min-width: 1025px) {
+  .about-body {
+    display: grid;
+    grid-template-columns: minmax(0, 700px) minmax(300px, 440px);
+    gap: 72px;
+    align-items: start;
+    justify-content: start;
+  }
+  .about-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    position: sticky;
+    top: 100px;
+  }
+  .about-aside-card {
+    background: white;
+    border: 1px solid var(--light-gray);
+    border-radius: 20px;
+    padding: 24px;
+  }
+  .about-aside-card .eyebrow { margin-bottom: 10px; }
+  .about-aside-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--navy);
+    line-height: 1.2;
+    margin: 0 0 18px;
+  }
+  .about-therapist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .about-therapist {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    background: white;
+    border: 1px solid var(--light-gray);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: box-shadow 0.3s, transform 0.3s, border-color 0.3s;
+  }
+  .about-therapist:hover {
+    box-shadow: 0 12px 32px rgba(27,43,75,0.08);
+    transform: translateY(-2px);
+    border-color: var(--sky);
+  }
+  .about-therapist img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    background: var(--light-gray);
+  }
+  .about-therapist span {
+    display: block;
+    padding: 8px 6px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--navy);
+    text-align: center;
+    line-height: 1.3;
+  }
+  .about-aside-link {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--teal);
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .about-aside-link:hover { color: var(--navy); }
+  .about-glance {
+    background: var(--navy);
+    border: none;
+  }
+  .about-glance .eyebrow { color: var(--light-teal); }
+  .about-glance .about-aside-title { color: white; }
+  .about-glance ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 0 20px;
+    padding: 0;
+  }
+  .about-glance li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: rgba(255,255,255,0.7);
+  }
+  .about-glance li::before {
+    content: "✓";
+    color: var(--light-teal);
+    font-weight: 600;
+    font-size: 13px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .about-aside-btn {
+    display: inline-block;
+    text-decoration: none;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    color: white;
+    padding: 9px 22px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+  .about-aside-btn:hover {
+    background: white;
+    color: var(--navy);
+    border-color: white;
+  }
+}
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VGMZ29JZN1"></script>
@@ -96,6 +224,44 @@
       <p class="section-p" style="margin-top:16px;">Hyde Park is a close-knit, welcoming community and that same warmth is at the heart of everything we do. We believe that getting help should be simple, not stressful, which is why we offer fully virtual care. No commute, no waiting room, no scheduling headaches — just thoughtful, personalized therapy from the comfort of wherever you are. Whether you're in Cincinnati or anywhere across Ohio, quality mental health support is only a click away.</p>
       <p class="section-p" style="margin-top:16px;">Our clinicians are licensed, trained, and experienced, bringing sensitivity and skill to every session. We are dedicated to improving our clients' emotional and behavioral wellbeing so they can thrive in their relationships, careers, and daily lives. Every therapist on our team holds at least 3 years and 1,000 hours of hands-on clinical experience and has been fully qualified and certified by Ohio's professional board.</p>
     </div>
+
+    <aside class="about-aside" aria-label="Practice highlights">
+      <div class="about-aside-card">
+        <div class="eyebrow">Our Team</div>
+        <h3 class="about-aside-title">Meet our therapists</h3>
+        <div class="about-therapist-grid">
+          <a class="about-therapist" href="/team/helen-magers/">
+            <img src="/images/Helen.jpg?v=20260918-1" alt="Helen Magers">
+            <span>Helen Magers</span>
+          </a>
+          <a class="about-therapist" href="/team/christine-heing/">
+            <img src="/images/Christine.jpg?v=20260918-1" alt="Christine Heing">
+            <span>Christine Heing</span>
+          </a>
+          <a class="about-therapist" href="/team/danni-ortega/">
+            <img src="/images/Danni.jpg?v=20260927-1" alt="Danni Ortega">
+            <span>Danni Ortega</span>
+          </a>
+          <a class="about-therapist" href="/team/denise-orchard/">
+            <img src="/images/Denise.jpg?v=20260927-1" alt="Denise Orchard">
+            <span>Denise Orchard</span>
+          </a>
+        </div>
+        <a class="about-aside-link" href="/team/">Meet Our Therapists →</a>
+      </div>
+      <div class="about-aside-card about-glance">
+        <div class="eyebrow">At a Glance</div>
+        <h3 class="about-aside-title">Practice highlights</h3>
+        <ul>
+          <li>Fully virtual across Ohio</li>
+          <li>Licensed Ohio clinicians (3+ years &amp; 1,000 hours experience)</li>
+          <li>Open 7 days a week, 9am–8pm</li>
+          <li>Free initial consultation</li>
+          <li>Major insurance, EAPs &amp; sliding scale accepted</li>
+        </ul>
+        <a class="about-aside-btn" href="/insurance/">Insurance &amp; Fees</a>
+      </div>
+    </aside>
   </section>
 <section class="final-cta">
   <div class="final-cta-inner">
