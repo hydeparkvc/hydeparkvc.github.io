@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Common Questions — Hyde Park Virtual Counseling</title>
+<meta name="description" content="Common Questions">
+<link rel="icon" type="image/png" href="/images/hyde-park-logo.png?v=20260918-1">
+<link rel="apple-touch-icon" href="/images/hyde-park-logo.png?v=20260918-1">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261110-4">
+<style>
+
+.faq-section { padding: 100px 60px; background: white; }
+.faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.faq-card { background: var(--cream); border: 1px solid var(--light-gray); border-radius: 18px; padding: 32px 28px; }
+.faq-card h2 { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
+.faq-card p { font-size: 15px; line-height: 1.8; color: var(--gray); }
+.faq-card a { color: var(--teal); text-decoration: none; font-weight: 500; overflow-wrap: anywhere; }
+.faq-card a:hover { text-decoration: underline; }
+@media (max-width: 1024px) { .faq-section { padding: 72px 32px; } }
+@media (max-width: 768px) { .faq-section { padding: 48px 20px !important; } .faq-grid { grid-template-columns: 1fr !important; } }
+
+.mobile-footer { display: none; background: #111827; padding: 40px 24px 32px; color: white; }
+.mobile-footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; color: var(--light-teal); margin-bottom: 10px; }
+.mobile-footer-mission { font-size: 14px; color: rgba(255,255,255,0.45); line-height: 1.75; margin-bottom: 28px; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 24px; }
+.mobile-footer-row { display: flex; align-items: center; gap: 12px; font-size: 14px; color: rgba(255,255,255,0.6); margin-bottom: 14px; }
+.mobile-footer-row a { color: var(--light-teal); text-decoration: none; }
+.mobile-footer-icon { font-size: 16px; width: 20px; flex-shrink: 0; }
+.mobile-footer-copy { margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.06); font-size: 11px; color: rgba(255,255,255,0.2); text-align: center; line-height: 1.8; }
+@media (max-width: 768px) {
+  footer { display: none !important; }
+  .mobile-footer { display: block; }
+  .inner-hero { padding: 88px 20px 48px !important; }
+  .inner-hero h1 { font-size: clamp(30px, 8vw, 44px) !important; }
+  .inner-hero p { font-size: 15px !important; }
+  .final-cta { padding: 60px 20px !important; }
+  .cta-btn-group { flex-direction: column; align-items: center; gap: 12px; }
+  .btn-white, .btn-outline-white { width: 100%; max-width: 300px; text-align: center; }
+}
+</style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VGMZ29JZN1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VGMZ29JZN1');
+</script>
+</head>
+<body>
+<nav>
+  <div class="nav-left">
+    <a class="nav-logo" href="/">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 21.7C17.3 17.5 22 13.5 22 9.5C22 6.4 19.6 4 16.5 4C14.7 4 13.1 4.9 12 6.2C10.9 4.9 9.3 4 7.5 4C4.4 4 2 6.4 2 9.5C2 13.5 6.7 17.5 12 21.7Z" fill="white"/>
+        </svg>
+      </div>
+      <div><div class="logo-text">Hyde Park</div><div class="logo-sub">Virtual Counseling</div></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/about/">About</a></li>
+      <li><a href="/team/">Our Therapists</a></li>
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/get-started/">How It Works</a></li>
+      <li><a href="/insurance/">Insurance &amp; Fees</a></li>
+    </ul>
+  </div>
+  <div class="nav-right">
+    <span class="nav-phone">(513) 310-8408</span>
+    <a href="/contact/" class="nav-cta">Get Started</a>
+  </div>
+  <button class="nav-hamburger" id="hamburgerBtn" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobileMenu" class="nav-mobile-menu">
+  <a href="/">Home</a>
+  <a href="/about/">About</a>
+  <a href="/team/">Our Therapists</a>
+  <a href="/services/">Services</a>
+  <a href="/get-started/">How It Works</a>
+  <a href="/insurance/">Insurance &amp; Fees</a>
+  <a href="/contact/" class="mobile-cta">Get Started →</a>
+</div>
+<div class="inner-hero">
+  <div class="inner-hero-content">
+    <h1>Common Questions</h1>
+  </div>
+</div>
+<section class="faq-section">
+  <div class="faq-grid">
+    <article class="faq-card">
+      <h2>Who do you work with?</h2>
+      <p>We offer virtual counseling for adults and couples. Every session is online, and you need to be physically in Ohio during each session.</p>
+    </article>
+    <article class="faq-card">
+      <h2>How do I get started?</h2>
+      <p>Book through our online scheduler at <a href="https://hptz.io/0mbHcIA">https://hptz.io/0mbHcIA</a>. After you request a time, we'll email you a few intake forms to fill out before your first session. You can also call us at <a href="tel:5133108408">(513) 310-8408</a> or email <a href="mailto:Admin@hydeparkvirtual.com">Admin@hydeparkvirtual.com</a>.</p>
+    </article>
+    <article class="faq-card">
+      <h2>Do you take my insurance?</h2>
+      <p>We work with several plans, including UnitedHealthcare, Ambetter/Buckeye, CareSource, Humana, Ohio Medicaid, and Medical Mutual. Each counselor accepts different plans, so we'll match you with someone in your network. We'll verify your coverage before your first session so you know where you stand.</p>
+    </article>
+    <article class="faq-card">
+      <h2>What if I don't want to use insurance?</h2>
+      <p>Self-pay, a sliding scale, and Employee Assistance Programs (EAPs) are all available. Reach out and we'll walk you through your options.</p>
+    </article>
+    <article class="faq-card">
+      <h2>Do you offer couples counseling?</h2>
+      <p>Yes. Danni Ortega, LISW-S, works with couples.</p>
+    </article>
+    <article class="faq-card">
+      <h2>What are your hours?</h2>
+      <p>Sessions are available 9 AM to 8 PM Eastern, seven days a week.</p>
+    </article>
+    <article class="faq-card">
+      <h2>What do I need for a virtual session?</h2>
+      <p>You'll need a phone, tablet, or computer with a camera, a steady internet connection, and a private space where you feel comfortable talking.</p>
+    </article>
+    <article class="faq-card">
+      <h2>What if I'm in a crisis?</h2>
+      <p>We aren't an emergency service. If you're in crisis, call or text 988, or call 911.</p>
+    </article>
+  </div>
+</section>
+<section class="final-cta">
+  <div class="final-cta-inner">
+    <div class="eyebrow">Join Our Community</div>
+    <h2>Start your healing<br>journey today</h2>
+    <p>We have openings for new clients and are ready to match you with the right counselor.</p>
+    <div class="cta-btn-group">
+      <a href="/contact/" class="btn-white">Get Started</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="f-col-head">Contact</div>
+      <div class="f-contact">
+        <a href="tel:5133108408">(513) 310-8408</a><br>
+        <a href="mailto:Admin@hydeparkvirtual.com">Admin@hydeparkvirtual.com</a><br><br class="f-gap">
+        Serving clients all across Ohio<br>
+        Open 7 days a week, 9am–8pm<span class="f-extra"><br>Free consultation, no commitment</span>
+      </div>
+    </div>
+    <div class="f-quick-links">
+      <div class="f-col-head">Quick Links</div>
+      <ul class="f-links">
+        <li><a href="/about/">About</a></li>
+        <li><a href="/team/">Our Therapists</a></li>
+        <li><a href="/services/">Services</a></li>
+        <li><a href="/get-started/">How It Works</a></li>
+        <li><a href="/insurance/">Insurance &amp; Fees</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Hyde Park Virtual Counseling. All rights reserved.</span>
+    <span>Designed and Deployed by Shaden Technology</span>
+    <span>HIPAA Compliant · Licensed in Ohio</span>
+  </div>
+</footer>
+<div class="mobile-footer">
+  <div class="mobile-footer-row"><span class="mobile-footer-icon">📞</span><a href="tel:5133108408">(513) 310-8408</a></div>
+  <div class="mobile-footer-row"><span class="mobile-footer-icon">✉️</span><a href="mailto:Admin@hydeparkvirtual.com">Admin@hydeparkvirtual.com</a></div>
+  <div class="mobile-footer-row"><span class="mobile-footer-icon">🕐</span>Open 7 days a week, 9am–8pm</div>
+  <div class="mobile-footer-row"><span class="mobile-footer-icon">📍</span>Serving clients all across Ohio</div>
+  <div class="mobile-footer-copy">© 2026 Hyde Park Virtual Counseling<br>HIPAA Compliant · Licensed in Ohio</div>
+</div>
+
+<script>
+  const btn = document.getElementById('hamburgerBtn');
+  const menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function() {
+    const isOpen = menu.classList.toggle('open');
+    btn.classList.toggle('is-open', isOpen);
+  });
+  menu.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      menu.classList.remove('open');
+      btn.classList.remove('is-open');
+    });
+  });
+</script>
+</body>
+</html>
